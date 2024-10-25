@@ -12,3 +12,8 @@ to set up need only
 3. laravel global
 4. node
 5. npm
+
+# Middleware
+user or app -> middleware -> controller
+
+# Database: MySql
