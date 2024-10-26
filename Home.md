@@ -17,3 +17,19 @@ to set up need only
 user or app -> middleware -> controller
 
 # Database: MySql
+
+
+# Matronic 8.2.3 
+set up, build, and run dev server
+
+## Build assets
+
+`cd starterkit`
+
+`npm install`
+
+`npm run dev`
+
+### run laravel
+
+`php artisan serve`
